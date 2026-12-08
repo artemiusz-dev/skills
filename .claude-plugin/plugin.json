@@ -1,0 +1,6 @@
+{
+  "name": "artemio-skills",
+  "version": "0.1.0",
+  "description": "Standalone Claude skills that do not depend on a particular stack or project.",
+  "license": "MIT"
+}

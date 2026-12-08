@@ -1,0 +1,11 @@
+{
+  "name": "artemio-skills",
+  "owner": { "name": "artemiusz-dev" },
+  "plugins": [
+    {
+      "name": "artemio-skills",
+      "source": "./",
+      "description": "Standalone Claude skills that do not depend on a particular stack or project."
+    }
+  ]
+}

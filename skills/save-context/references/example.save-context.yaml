@@ -1,0 +1,23 @@
+# Example for a product team's repository. All names are invented.
+version: 1
+
+rules_file: docs/how-we-document.md
+sources_of_truth: [CLAUDE.md, docs/]
+
+routes:
+  - id: decision                       # replaces the built-in route (memory)
+    to: "docs/decisions.md > Log"
+    also: ["docs/roadmap.md: if a date or milestone moved"]
+  - id: domain-term
+    what: A business term whose meaning was clarified
+    to: docs/glossary.md
+  - id: customer-note
+    what: Something a named customer asked for or complained about
+    to: "customers/<customer>/notes.md > Requests"
+    create: true
+
+health:
+  CLAUDE.md: { max_kb: 25 }
+
+never_save:
+  - Customer contact details

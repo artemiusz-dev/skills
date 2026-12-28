@@ -2,5 +2,8 @@
   "name": "artemio-skills",
   "version": "0.2.0",
   "description": "Standalone Claude skills that do not depend on a particular stack or project.",
+  "author": {
+    "name": "artemiusz-dev"
+  },
   "license": "MIT"
 }

@@ -61,7 +61,7 @@ scheme is shared by all repositories and described in
 1. A PR that changes what the plugin ships (`shipped` in `release.json`) bumps the version:
 
    ```bash
-   npx --yes --allow-git=root github:artemiusz-dev/release-kit#v1.0.1 --prepare patch   # or minor / major / X.Y.Z
+   npx --yes --allow-git=root github:artemiusz-dev/release-kit#v1.1.0 --prepare patch   # or minor / major / X.Y.Z
    ```
 
    Describe the change under the new heading in `CHANGELOG.md` and commit everything with the work.

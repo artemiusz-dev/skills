@@ -22,6 +22,16 @@ As a plugin:
 
 Or copy one skill folder into `~/.claude/skills/`.
 
+This repository is also the marketplace for the other two plugins. Add it once, then install what you need:
+
+```
+/plugin marketplace add artemiusz-dev/skills
+/plugin install frontend-harness@artemio-skills
+/plugin install jobsearch-harness@artemio-skills
+```
+
+Each of those repositories still has its own marketplace. Install a plugin from one of the two, not both.
+
 ## Running `pr-review` without prompts
 
 To let its read-only scripts run without a permission prompt, add this to a project's `.claude/settings.json`.

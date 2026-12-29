@@ -1,12 +1,30 @@
 {
   "name": "artemio-skills",
-  "owner": { "name": "artemiusz-dev" },
-  "description": "Standalone Claude skills that do not depend on a particular stack or project.",
+  "owner": {
+    "name": "artemiusz-dev"
+  },
+  "description": "The plugins by artemiusz-dev: standalone skills, a frontend harness and a job-search pipeline.",
   "plugins": [
     {
       "name": "artemio-skills",
       "source": "./",
       "description": "Standalone Claude skills that do not depend on a particular stack or project."
+    },
+    {
+      "name": "frontend-harness",
+      "source": {
+        "source": "github",
+        "repo": "artemiusz-dev/frontend-harness"
+      },
+      "description": "A review gate, plan review, Figma and browser checks and safety hooks for JavaScript/TypeScript frontend projects."
+    },
+    {
+      "name": "jobsearch-harness",
+      "source": {
+        "source": "github",
+        "repo": "artemiusz-dev/jobsearch-harness"
+      },
+      "description": "Scan boards, score job descriptions, tailor CVs and letters, track applications, follow up, prepare for interviews and compare offers."
     }
   ]
 }

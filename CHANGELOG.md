@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 - 2026-12-29
+
+- The marketplace in this repository also lists `frontend-harness` and `jobsearch-harness`, so one `marketplace add` covers all three plugins.
+
 ## 0.2.2 - 2026-12-29
 
 - `human-text` keeps the substance of official and legal text word for word: the kind of leave or claim, references to laws and contracts, amounts, dates and parties. It used to drop some of them as filler.

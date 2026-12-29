@@ -57,7 +57,8 @@ its summary — surface that to the user before spending a review on it.
    spends the author's attention on noise. Leave out problems the diff didn't introduce; an
    unrelated pre-existing bug isn't this PR's business. Leave out praise.
 
-   If the project keeps a known-issues or backlog file (its `CLAUDE.md` says where), read it before
+   If the project keeps a known-issues or backlog file (its `CLAUDE.md` says where; failing that,
+   `.claude/docs/known-issues.md`), read it and any area files it links as this PR changes them, before
    drafting and drop what it already carries: a candidate already listed there is recorded, not
    missed. The inverse is a finding in its own right: if the project's `CLAUDE.md` requires deferred
    findings to be recorded in the same change and the PR introduces a problem it does not record,

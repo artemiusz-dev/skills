@@ -22,6 +22,23 @@ As a plugin:
 
 Or copy one skill folder into `~/.claude/skills/`.
 
+## Running `pr-review` without prompts
+
+To let its read-only scripts run without a permission prompt, add this to a project's `.claude/settings.json`.
+`post_review.py` is left off so posting always asks:
+
+```json
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 */skills/pr-review/scripts/fetch_pr.py *)",
+      "Bash(python3 */skills/pr-review/scripts/check_comments.py *)",
+      "Bash(python3 */skills/pr-review/scripts/diff_anchors.py *)"
+    ]
+  }
+}
+```
+
 ## Setting up `save-context`
 
 Installing the plugin asks for nothing. The first time you say "save context" in a project, the skill looks at its files, proposes where each kind of information should go, and writes `.save-context.yaml` to the project root after you confirm. Run `/artemio-skills:save-context setup` to change it later. Fields: [`config.md`](skills/save-context/references/config.md). Without the file, a save that Claude starts by itself goes to memory only.

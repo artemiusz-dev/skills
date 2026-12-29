@@ -20,6 +20,7 @@ jobs:
       - run: npm install -g @anthropic-ai/claude-code@2.1.358
       - run: claude plugin validate . --strict
       - run: python3 -m compileall -q skills
+      - run: python3 -m unittest discover -s skills/pr-review/scripts -p 'test_*.py'
 
   version:
     # A PR that changes shipped files must bump the version and describe it in CHANGELOG.md.

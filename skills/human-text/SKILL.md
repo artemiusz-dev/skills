@@ -89,7 +89,7 @@ Would a native speaker actually say this, or does it only look correct on paper?
 Text written for the user goes out under their name, so every claim in it about their circumstances must come from them. This is where generated text most often goes wrong: to sound warm or complete, the model adds small plausible touches that nobody said: "мне здесь комфортно", "I'm happy where I am", "платежи всегда вношу вовремя", "I take good care of the apartment", "переезжать не планирую", "I'd love to learn more about your culture". These read as human, which is exactly why they're dangerous: the user may send them without noticing.
 
 - Allowed beyond the user's facts: greetings, thanks, a polite request, a sign-off, and a plain statement of what the text asks for.
-- "Happy to", "glad to", "буду рад", «с удовольствием» state a feeling too. Write the wish itself: "I'd like to renew", «хочу продлить договор».
+- "Happy to", "glad to", "буду рад", «с удовольствием» state a feeling too. Write the wish itself: "I'd like to renew", «хочу продлить договор». The same goes for reasons nobody gave ("so that I have clarity", «мне важно знать») and for asking to confirm in writing.
 - Not allowed: invented feelings, motives, plans, habits, conduct ("always on time", "keeps it clean"), achievements, numbers, names, dates, or compliments about the recipient or their company.
 - Don't widen the ask. If the user wants an extension and a frozen price, don't add questions about contract formats or next steps ("когда удобно оформить?"), "if you have questions or other proposals", or offers to come in person, call or send documents.
 - A shorter text is the right answer when facts are thin. Don't pad to hit a length; if a requested length can't be reached honestly, write the honest length and say so in one line.
@@ -106,7 +106,7 @@ Markdown syntax (`**bold**`, `##`, `---`, backticked code, `- ` bullets) is norm
 
 Some text needs formal or structured language by nature: legal documents/contracts/ToS, official letters and complaints, notarial texts, clinical summaries for institutions, academic abstracts and papers, ATS-targeted job descriptions, code comments.
 
-**What such a text means stays untouched, even when the user asks for something more human.** Keep word for word: the kind of leave, right, claim or document ("ежегодный оплачиваемый отпуск" is not "отпуск"), every reference to a law, article, clause or contract, amounts and dates including the amount in words, parties, addressee, heading, signature block. They look like bureaucratic filler and carry the legal meaning: without the article number a leave request is a different document. If nothing but such parts is left to change, return the text as it is, or with the one or two filler words removed, and say so in one line.
+**What such a text means stays untouched, even when the user asks for something more human.** Keep word for word: the kind of leave, right, claim or document ("ежегодный оплачиваемый отпуск" is not "отпуск"), every reference to a law, article, clause or contract, amounts and dates including the amount in words, parties, addressee, heading, signature block. They look like bureaucratic filler and carry the legal meaning: without the article number a leave request is a different document. If nothing but such parts is left to change, return the text as it is, or with the one or two filler words removed, and say so in one line. Always put the text itself in the reply: "leave it as it is" without the text makes the user go and find it.
 
 For these, **don't ask and don't interrupt**: skip the stylistic humanizing (register, rhythm, structure stay formal), but still remove definitive tells, filler, and vague unsupported claims. If the user explicitly asks to humanize such text, offer once: A) full rewrite, B) partial (remove forbidden phrases and filler, keep formal register), C) no change; default to B when ambiguous.
 
@@ -146,7 +146,7 @@ Zero definitive hits does not mean human; say that when the verdict is "none fou
 2. Then a compact "What changed" block, one line per issue: `— [ID or issue]: before → after (why)`.
 3. List anything you could not fix because specifics were missing ("needs a number for X"). Never invent them.
 
-Re-scan the rewrite before delivering: you may not have swapped one tell for another, and you may not have added claims.
+Before delivering, search the rewrite itself (not the "What changed" block) for «не просто», «не только», "not just", "not only" and make each a plain statement. Re-scan the rewrite: you may not have swapped one tell for another, and you may not have added claims.
 
 ## Generate mode output
 

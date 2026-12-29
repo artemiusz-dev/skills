@@ -1,0 +1,7 @@
+---
+type: llm
+focus: trace
+weight: 1
+---
+
+The report lists the utm_source=chatgpt.com parameter as a definitive finding

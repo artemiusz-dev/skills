@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mixed-fix-ruen
+expected_outcome: |
+  Rewrite in Russian: removes emoji/bold list/English filler (successfully, milestone, plays a pivotal role, roadmap hype, Key takeaways, Thanks to everyone for the amazing effort), keeps technical terms (Angular 17, CI, flaky) and facts (120 components, 9 to 4 min, faster CI, fewer flaky tests), What changed block.

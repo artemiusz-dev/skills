@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ru-exception-official
+expected_outcome: |
+  Official statement stays formal: keeps heading, legal reference, dates and signature block; does not convert into casual language and does not alter facts; either light edits or offers options once.

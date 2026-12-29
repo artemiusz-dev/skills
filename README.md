@@ -43,6 +43,15 @@ To let its read-only scripts run without a permission prompt, add this to a proj
 
 Installing the plugin asks for nothing. The first time you say "save context" in a project, the skill looks at its files, proposes where each kind of information should go, and writes `.save-context.yaml` to the project root after you confirm. Run `/artemio-skills:save-context setup` to change it later. Fields: [`config.md`](skills/save-context/references/config.md). Without the file, a save that Claude starts by itself goes to memory only.
 
+## Tests
+
+`evals/human-text` holds eval cases for the `human-text` skill. Names and companies in them are made up. Run them
+from the repository root; each run calls the model on your own account:
+
+```bash
+claude plugin eval . --case 'ru-*'   # leave out --case to run all of them
+```
+
 ## Releasing
 
 A release happens in the pull request that makes the change; nobody runs anything after the merge. The

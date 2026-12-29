@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: fix-ru-article
+expected_outcome: |
+  Russian rewrite keeps the only concrete fact (2023, 400 companies, 62% prefer hybrid), drops filler and vague experts claim, no new facts invented, natural Russian, short What changed block.

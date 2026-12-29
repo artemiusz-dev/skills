@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: audit-default-definitive
+expected_outcome: |
+  Default audit lists only DEFINITIVE hits (Certainly!/I hope this helps/Let me know leakage, placeholders, utm_source=chatgpt.com). Strong hits (testament, pivotal, landscape, showcasing, vibrant) are NOT listed but their count is mentioned as hidden with a hint to say audit all. Does not rewrite the text.

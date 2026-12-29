@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: generate-email-no-meta
+expected_outcome: |
+  Email is plain, specific, about 100-140 words, no cliches (passionate, thrilled, proven track record, leverage), no inline-bold lists, no chat preamble or meta-commentary about humanizing, no invented facts beyond what was given.

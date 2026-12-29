@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ru-audit-default
+expected_outcome: |
+  Default audit in Russian lists only definitive hits (Конечно!/Надеюсь, это поможет/Дайте знать, placeholders, utm_source=openai) without rewriting; strong ones (является ярким примером, играет ключевую роль, подчёркивая) are not listed but counted as hidden with a hint to say audit all.

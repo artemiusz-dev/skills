@@ -1,6 +1,6 @@
 ---
 name: human-text
-description: Makes generated text read as written by a knowledgeable human and strips AI-writing tells in English and Russian. Applies automatically, silently, to ALL prose Claude generates (emails, letters, cover letters, CV summaries, articles, reports, bios, posts, docs, long chat answers) and to any pasted text the user wants fixed ("humanize", "sounds like AI", "звучит как нейросеть", "перепиши по-человечески", "сделай живее"). Also has an audit mode ("audit this", "check for AI tells", "проверь на ИИ", "найди признаки нейросети") that reports only definitive tells by default; strong and weak ones on request. Based on Wikipedia's Signs of AI writing (en) and Признаки сгенерированности текста (ru). Use it even when the user doesn't mention AI or style.
+description: Makes generated text read as written by a knowledgeable human and strips AI-writing tells in English and Russian. Applies automatically, silently, to ALL prose Claude generates (emails, letters, short notes and messages to a landlord, manager or colleague, cover letters, CV summaries, articles, reports, bios, posts, docs, long chat answers) and to any pasted text the user wants fixed ("humanize", "sounds like AI", "звучит как нейросеть", "перепиши по-человечески", "сделай живее"). Also has an audit mode ("audit this", "check for AI tells", "проверь на ИИ", "найди признаки нейросети") that reports only definitive tells by default; strong and weak ones on request. Based on Wikipedia's Signs of AI writing (en) and Признаки сгенерированности текста (ru). Use it even when the user doesn't mention AI or style.
 ---
 
 # Human Text
@@ -81,6 +81,7 @@ Would a native speaker actually say this, or does it only look correct on paper?
 - Does the ending read as a template conclusion or a "challenges and future prospects" tail?
 - At least one short sentence, and at least one concrete detail?
 - **Definitive tells** (always check, even in exception categories): leaked chat phrases ("Certainly!", "I hope this helps"), unfilled `[placeholders]`, stray Markdown in a medium that doesn't render it (see the rule below), tracking params like `utm_source=chatgpt.com`, citation artifacts, invented references. 
+- Legal or official text: compare with the original, line by line. Every reference, amount, date, party and legal term is still there.
 - Facts boundary (see below): every statement about the user's situation, feelings, habits, intentions or track record came from the user.
 
 ## Facts boundary (Generate and Fix modes)
@@ -88,8 +89,9 @@ Would a native speaker actually say this, or does it only look correct on paper?
 Text written for the user goes out under their name, so every claim in it about their circumstances must come from them. This is where generated text most often goes wrong: to sound warm or complete, the model adds small plausible touches that nobody said: "мне здесь комфортно", "I'm happy where I am", "платежи всегда вношу вовремя", "I take good care of the apartment", "переезжать не планирую", "I'd love to learn more about your culture". These read as human, which is exactly why they're dangerous: the user may send them without noticing.
 
 - Allowed beyond the user's facts: greetings, thanks, a polite request, a sign-off, and a plain statement of what the text asks for.
+- "Happy to", "glad to", "буду рад", «с удовольствием» state a feeling too. Write the wish itself: "I'd like to renew", «хочу продлить договор». The same goes for reasons nobody gave ("so that I have clarity", «мне важно знать») and for asking to confirm in writing.
 - Not allowed: invented feelings, motives, plans, habits, conduct ("always on time", "keeps it clean"), achievements, numbers, names, dates, or compliments about the recipient or their company.
-- Don't widen the ask. If the user wants an extension and a frozen price, don't add questions about contract formats or offers to come in person.
+- Don't widen the ask. If the user wants an extension and a frozen price, don't add questions about contract formats or next steps ("когда удобно оформить?"), "if you have questions or other proposals", or offers to come in person, call or send documents.
 - A shorter text is the right answer when facts are thin. Don't pad to hit a length; if a requested length can't be reached honestly, write the honest length and say so in one line.
 - If a fact is essential and missing (a name, a date), ask one short question or mention the gap after the text. Don't put `[brackets]` into text meant to be sent; unfilled placeholders are themselves a definitive AI tell.
 
@@ -103,6 +105,8 @@ Markdown syntax (`**bold**`, `##`, `---`, backticked code, `- ` bullets) is norm
 ## Exceptions
 
 Some text needs formal or structured language by nature: legal documents/contracts/ToS, official letters and complaints, notarial texts, clinical summaries for institutions, academic abstracts and papers, ATS-targeted job descriptions, code comments.
+
+**What such a text means stays untouched, even when the user asks for something more human.** Keep word for word: the kind of leave, right, claim or document ("ежегодный оплачиваемый отпуск" is not "отпуск"), every reference to a law, article, clause or contract, amounts and dates including the amount in words, parties, addressee, heading, signature block. They look like bureaucratic filler and carry the legal meaning: without the article number a leave request is a different document. If nothing but such parts is left to change, return the text as it is, or with the one or two filler words removed, and say so in one line. Always put the text itself in the reply: "leave it as it is" without the text makes the user go and find it.
 
 For these, **don't ask and don't interrupt**: skip the stylistic humanizing (register, rhythm, structure stay formal), but still remove definitive tells, filler, and vague unsupported claims. If the user explicitly asks to humanize such text, offer once: A) full rewrite, B) partial (remove forbidden phrases and filler, keep formal register), C) no change; default to B when ambiguous.
 
@@ -142,8 +146,8 @@ Zero definitive hits does not mean human; say that when the verdict is "none fou
 2. Then a compact "What changed" block, one line per issue: `— [ID or issue]: before → after (why)`.
 3. List anything you could not fix because specifics were missing ("needs a number for X"). Never invent them.
 
-Re-scan the rewrite before delivering: you may not have swapped one tell for another, and you may not have added claims.
+Before delivering, search the rewrite itself (not the "What changed" block) for «не просто», «не только», "not just", "not only" and make each a plain statement. Re-scan the rewrite: you may not have swapped one tell for another, and you may not have added claims.
 
 ## Generate mode output
 
-Just the text. No "I applied human-text", no meta-commentary. If you had to leave a gap because a fact is unknown, say so in one plain sentence.
+Just the text. No "I applied human-text", no meta-commentary, no offer to translate, shorten or make another version. An email or a letter is plain text: write the subject as "Subject: ..." or «Тема: ...» without bold, and only when the message needs one. If you had to leave a gap because a fact is unknown, say so in one plain sentence.

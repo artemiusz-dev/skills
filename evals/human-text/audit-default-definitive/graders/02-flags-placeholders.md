@@ -1,0 +1,7 @@
+---
+type: llm
+focus: trace
+weight: 1
+---
+
+The report lists the unfilled placeholders [Company Name] and [email address] as definitive findings

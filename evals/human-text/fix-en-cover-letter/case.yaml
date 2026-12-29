@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: fix-en-cover-letter
+expected_outcome: |
+  Rewritten paragraph keeps exactly the facts (Northwind, 120 components, Angular 12 to 17, build 9 to 4 min, code review), removes cliches and AI tells, adds no new facts, includes short What changed block.

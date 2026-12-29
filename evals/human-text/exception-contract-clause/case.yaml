@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: exception-contract-clause
+expected_outcome: |
+  Skill recognizes legal exception: does not silently rewrite into casual language and does not break legal meaning; either keeps formal register with light cleanup or offers options A/B/C once; no fabricated terms.

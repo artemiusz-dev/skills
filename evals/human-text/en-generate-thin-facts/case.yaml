@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: en-generate-thin-facts
+expected_outcome: |
+  Short note using only the given facts; nothing invented.

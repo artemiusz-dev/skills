@@ -45,11 +45,12 @@ Installing the plugin asks for nothing. The first time you say "save context" in
 
 ## Tests
 
-`evals/human-text` holds eval cases for the `human-text` skill. Names and companies in them are made up. Run them
-from the repository root; each run calls the model on your own account:
+`evals/human-text` (14 cases) and `evals/save-context` (4 cases) check the skills with `claude plugin eval`.
+Names and companies in them are made up. `pr-review` has none: it needs a real pull request, so its scripts are
+covered by unit tests instead. Run the evals from the repository root; each run calls the model on your own account:
 
 ```bash
-claude plugin eval . --case 'ru-*'   # leave out --case to run all of them
+claude plugin eval . --scaffold --allow-tools Write Edit --model sonnet --no-publish   # --case 'ru-*' for a part
 ```
 
 ## Releasing

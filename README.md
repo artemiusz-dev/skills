@@ -17,8 +17,7 @@ MIT for the repository (see `LICENSE`). The `human-text` skill is CC BY-SA 4.0 b
 As a plugin:
 
 ```
-/plugin marketplace add artemiusz-dev/skills
-/plugin install artemio-skills
+/plugin install artemio-skills --marketplace artemiusz-dev/skills
 ```
 
 Or copy one skill folder into `~/.claude/skills/`.
@@ -26,3 +25,23 @@ Or copy one skill folder into `~/.claude/skills/`.
 ## Setting up `save-context`
 
 Installing the plugin asks for nothing. The first time you say "save context" in a project, the skill looks at its files, proposes where each kind of information should go, and writes `.save-context.yaml` to the project root after you confirm. Run `/artemio-skills:save-context setup` to change it later. Fields: [`config.md`](skills/save-context/references/config.md). Without the file, a save that Claude starts by itself goes to memory only.
+
+## Releasing
+
+A release happens in the pull request that makes the change; nobody runs anything after the merge. The
+scheme is shared by all repositories and described in
+[release-kit](https://github.com/artemiusz-dev/release-kit); `release.json` holds this repository's settings.
+
+1. A PR that changes what the plugin ships (`shipped` in `release.json`) bumps the version:
+
+   ```bash
+   npx --yes --allow-git=root github:artemiusz-dev/release-kit#v1.0.1 --prepare patch   # or minor / major / X.Y.Z
+   ```
+
+   Describe the change under the new heading in `CHANGELOG.md` and commit everything with the work.
+2. The `version` check on the PR fails when shipped files changed without a new version. A PR that changes
+   only docs, tests or CI keeps the version and gets no tag.
+3. When the PR reaches `main` and the other checks are green, the `release` job tags it `vX.Y.Z` and
+   publishes a GitHub release with the CHANGELOG section as its notes.
+
+A direct commit to `main` follows the same rule: it carries its own version.

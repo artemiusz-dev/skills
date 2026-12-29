@@ -1,0 +1,13 @@
+{
+  "name": "artemio-skills",
+  "versionFiles": [
+    ".claude-plugin/plugin.json"
+  ],
+  "shipped": [
+    "skills/**",
+    ".claude-plugin/**"
+  ],
+  "notShipped": [
+    "**/test_*.py"
+  ]
+}

@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # Keeps the pinned actions, release-kit among them, up to date: one pull request a week at most.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ['*']
+    commit-message:
+      prefix: ci
+      include: scope

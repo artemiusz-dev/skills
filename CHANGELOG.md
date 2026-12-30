@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 - 2026-12-30
+
+- `pr-review` no longer comments on what the author already states, and names other open PRs that conflict with the one under review.
+
 ## 1.1.0 - 2026-12-30
 
 - New skill `no-comments`: removes comments from code, JSDoc included, keeps TODOs and the comments tools depend on, and checks with a script that only comments changed. `setup` adds a `CLAUDE.md` rule against new ones.

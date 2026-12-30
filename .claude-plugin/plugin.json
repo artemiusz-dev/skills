@@ -1,6 +1,6 @@
 {
   "name": "artemio-skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Standalone Claude skills that do not depend on a particular stack or project.",
   "author": {
     "name": "artemiusz-dev"

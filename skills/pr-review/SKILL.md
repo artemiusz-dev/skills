@@ -57,6 +57,14 @@ its summary — surface that to the user before spending a review on it.
    spends the author's attention on noise. Leave out problems the diff didn't introduce; an
    unrelated pre-existing bug isn't this PR's business. Leave out praise.
 
+   Leave out what the author already knows: a release or deploy order, a merge prerequisite or a
+   follow-up that the description or a reply already states, and the values a test or fixture sets.
+   A comment has to tell the author something new.
+
+   Check for overlap with other open PRs: `gh pr list --state open --limit 50 --json number,title,files`.
+   For one that changes the same files, read enough of its diff to tell. If both add the same thing or
+   make conflicting changes, say so with its number: whichever merges second will conflict.
+
    If the project keeps a known-issues or backlog file (its `CLAUDE.md` says where; failing that,
    `.claude/docs/known-issues.md`), read it and any area files it links as this PR changes them, before
    drafting and drop what it already carries: a candidate already listed there is recorded, not

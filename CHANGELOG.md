@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2026-12-30
+
+- New skill `no-comments`: removes comments from code, JSDoc included, keeps TODOs and the comments tools depend on, and checks with a script that only comments changed. `setup` adds a `CLAUDE.md` rule against new ones.
+
 ## 1.0.0 - 2026-12-30
 
 - First stable release. The skills are unchanged since 0.2.2.

@@ -8,6 +8,7 @@
     ".claude-plugin/**"
   ],
   "notShipped": [
-    "**/test_*.py"
+    "**/test_*.py",
+    "**/*.test.cjs"
   ]
 }

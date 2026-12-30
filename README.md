@@ -11,7 +11,7 @@ Standalone Claude skills that do not depend on a particular stack or project.
 
 ## Licenses
 
-MIT for the repository (see `LICENSE`). The `human-text` skill is CC BY-SA 4.0 because it adapts Wikipedia material; its folder carries its own `LICENSE.md` and `NOTICE.md`.
+MIT for the repository (see `LICENSE`). The `human-text` skill is CC BY-SA 4.0 because it adapts Wikipedia material; its folder carries its own `LICENSE.md` and `NOTICE.md`. Ideas borrowed by other skills are credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Install
 

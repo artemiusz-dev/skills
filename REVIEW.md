@@ -14,7 +14,7 @@ Report at most five. Skip wording preferences in Markdown.
 
 ## Skip
 
-- `evals/**/fixture.sh` holds planted problems on purpose.
+- `evals/**/fixture.sh` and `evals/fixtures/**` hold planted problems on purpose.
 
 ## Evidence
 

@@ -53,6 +53,11 @@ covered by unit tests instead. Run the evals from the repository root; each run 
 claude plugin eval . --scaffold --allow-tools Write Edit --model sonnet --no-publish   # --case 'ru-*' for a part
 ```
 
+The threshold is 1.0 for `save-context` (every case passes) and a mean of at least 0.9 for `human-text`, whose graders
+and answers vary between runs. On 2026-12-30 (version 0.2.2, Sonnet, two runs per case, with the plugin only)
+`save-context` scored 1.00 and `human-text` 0.93. The known weak case is `ru-generate-letter` at 0.75: the letter sometimes
+gains an intention nobody stated, or comes out shorter than asked.
+
 ## Releasing
 
 A release happens in the pull request that makes the change; nobody runs anything after the merge. The

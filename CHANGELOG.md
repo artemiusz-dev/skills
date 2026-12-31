@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 - 2026-12-30
+
+- Compiled Python files no longer ship with `pr-review`.
+
 ## 1.2.0 - 2026-12-30
 
 - `pr-review` no longer comments on what the author already states, and names other open PRs that conflict with the one under review.
